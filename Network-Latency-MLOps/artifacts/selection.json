@@ -1,0 +1,17 @@
+{
+    "best_model": "Logistic Regression",
+    "validation_macro_f1": 0.7698209718670077,
+    "features": [
+        "concurrent_sessions",
+        "uplink_utilization",
+        "available_capacity",
+        "packet_loss",
+        "background_traffic",
+        "access_point_load",
+        "redundancy_available",
+        "exam_session",
+        "sessions_per_100_mbps",
+        "background_capacity_ratio",
+        "combined_congestion"
+    ]
+}

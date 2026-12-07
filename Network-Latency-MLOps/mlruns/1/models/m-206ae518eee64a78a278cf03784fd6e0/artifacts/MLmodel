@@ -1,0 +1,23 @@
+artifact_path: /content/Network-Latency-MLOps/mlruns/1/models/m-206ae518eee64a78a278cf03784fd6e0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: pickle
+    sklearn_version: 1.6.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-206ae518eee64a78a278cf03784fd6e0
+model_size_bytes: 5465665
+model_uuid: m-206ae518eee64a78a278cf03784fd6e0
+prompts: null
+run_id: 38e20b68f80146609a4373709b965b74
+utc_time_created: '2026-12-07 09:31:58.511752'

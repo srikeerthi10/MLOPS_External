@@ -1,0 +1,53 @@
+[
+    {
+        "Dataset": "V1 Test",
+        "Accuracy": 0.84375,
+        "Precision": 0.82576726342711,
+        "Recall": 0.8593722447540116,
+        "Macro F1": 0.8338801445242743,
+        "Confusion Matrix": [
+            [
+                87,
+                20
+            ],
+            [
+                5,
+                48
+            ]
+        ]
+    },
+    {
+        "Dataset": "V2 Test",
+        "Accuracy": 0.7375,
+        "Precision": 0.7366666666666666,
+        "Recall": 0.7253968253968254,
+        "Macro F1": 0.7279352226720648,
+        "Confusion Matrix": [
+            [
+                22,
+                13
+            ],
+            [
+                8,
+                37
+            ]
+        ]
+    },
+    {
+        "Dataset": "Pooled Test",
+        "Accuracy": 0.8083333333333333,
+        "Precision": 0.8068908030008335,
+        "Recall": 0.8174762862891636,
+        "Macro F1": 0.8063973063973064,
+        "Confusion Matrix": [
+            [
+                109,
+                33
+            ],
+            [
+                13,
+                85
+            ]
+        ]
+    }
+]
